@@ -1,0 +1,4 @@
+interface:
+  display_name: "羊羽 · 风格化草地"
+  short_description: "制作可交互的动漫草坡与风吹草浪，支持第四期树木和离线预览"
+  default_prompt: "用 $yangyu-stylized-grass 生成一片能看见风浪的明亮草坡，并检查远景和贴地机位。"

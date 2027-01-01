@@ -1,5 +1,21 @@
 # 🦊 羊羽 · AI 游戏开发工具箱
 
+## 第 005 期 ｜ 让风吹过一整片草坡
+
+[**下载草地 Skill 和演示工程**](https://github.com/beastboy001/YangYu-GameDev-Toolkit/releases/download/ep005-v1.0.0/yangyu-stylized-grass.zip)　·　[**复制完整提示词**](episodes/005/yangyu-stylized-grass/提示词.txt)　·　[查看源码](episodes/005/yangyu-stylized-grass)
+
+![羊羽风格化草地离线演示](episodes/005/preview.jpg)
+
+**只想看效果？** 解压整个 ZIP，进入 yangyu-stylized-grass，双击 demo.html。用支持 WebGL2 的 Edge 或 Chrome 打开，保留旁边的 assets 文件夹。树已经带上了，不用安装 Python 或第四期工具。
+
+点「调节风场」，把草浪亮度降到零，观察草尖先后弯下去。再慢慢加回亮度，看看风怎样扫过草坡。空格暂停，H 隐藏控件，还能切到草尖机位。
+
+**想让 AI 帮你做？** 把提示词里的引擎和平台换成自己的。已有草地可从第 ④ 步开始。浏览器示例展示风场原理，提示词还包括迁移到其他引擎时的疏密控制和性能建议。
+
+**使用 Codex** 将解压出的 yangyu-stylized-grass 整个目录放进用户目录下的 `.agents/skills/`，重新打开会话，输入「用 $yangyu-stylized-grass 生成一个可离线打开的草坡，先用 12000 簇草」。也可以直接在解压目录中运行 `python scripts/build.py --out meadow.html` 生成单文件。
+
+---
+
 ## 第 004 期 ｜ 用 AI 做一棵有手绘感的树
 
 [**下载树木 Skill 和提示词**](https://github.com/beastboy001/YangYu-GameDev-Toolkit/releases/download/ep004-v1.0.0/yangyu-stylized-tree.zip)　·　[**复制提示词**](#prompt)　·　[**安装与使用**](#install)　·　[查看源码](episodes/004/yangyu-stylized-tree)
